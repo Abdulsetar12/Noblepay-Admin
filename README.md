@@ -1,4 +1,4 @@
-# Noblepay-backend
+# Noblepay-Admin
 
 Noble Pay **Admin** dashboard (React + Vite + TypeScript + MUI). Connects to the Noble Pay Admin API for login, user search, and KYC review.
 
